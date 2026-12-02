@@ -4,7 +4,7 @@ A portal for an FMCG brand's sales centers and door-to-door reps: stock advances
 
 [![Preview](preview.png)](https://cakkamidi.github.io/field-sales-portal-mockup/)
 
-**[Open the live mockup](https://cakkamidi.github.io/field-sales-portal-mockup/)** · [Full case study](https://cakkamidi.github.io/projects/field-sales-portal.html)
+**[Open the interactive mockup](https://cakkamidi.github.io/field-sales-portal-mockup/)**: drag, sort, tick and click through it · [Full case study](https://cakkamidi.github.io/projects/field-sales-portal.html)
 
 ## What it shows
 - Stock advance approvals
